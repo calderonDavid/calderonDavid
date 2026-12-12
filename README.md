@@ -1,70 +1,70 @@
 <h1 align="center">David Santiago Calderón Idárraga</h1>
-<p align="center"><b>Estudiante de Ingeniería de Sistemas · Pontificia Universidad Javeriana · Bogotá, Colombia</b></p>
+<p align="center"><b>Systems Engineering Student · Pontificia Universidad Javeriana · Bogotá, Colombia</b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/david-santiago-calderon-idarraga-713875286/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:calderondsantiago@javeriana.edu.co"><img src="https://img.shields.io/badge/Correo-calderondsantiago%40javeriana.edu.co-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
+  <a href="mailto:calderondsantiago@javeriana.edu.co"><img src="https://img.shields.io/badge/Email-calderondsantiago%40javeriana.edu.co-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/calderonDavid"><img src="https://img.shields.io/badge/GitHub-calderonDavid-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ---
 
-## Sobre mí
+## About me
 
-Estudiante de sexto semestre de Ingeniería de Sistemas con experiencia práctica en desarrollo web y móvil, bases de datos, sistemas distribuidos, redes de computadores e integración de servicios de IA con las APIs de OpenAI y Gemini. Me interesan el desarrollo de software y la ciberseguridad, con énfasis en sistemas confiables, seguros y escalables.
+Sixth-semester Systems Engineering student with hands-on experience in web and mobile development, databases, distributed systems, computer networks, and integrating AI services through the OpenAI and Gemini APIs. I am especially interested in software development and cybersecurity, with a focus on reliable, secure, and scalable systems.
 
-- 🏆 Dos de mis proyectos ganaron el **primer lugar** en competencias de la universidad.
-- 🧑‍🏫 Monitor de **Redes y Comunicaciones** en la Javeriana.
-- 🌎 Español nativo · Inglés B2.
+- 🏆 Two of my projects won **first place** in university competitions.
+- 🧑‍🏫 Teaching assistant for **Networks and Communications** at Javeriana.
+- 🌎 Spanish (native) · English (B2).
 
-## Educación
+## Education
 
 | | |
 |---|---|
-| **Pontificia Universidad Javeriana** · Bogotá | Ingeniería de Sistemas · ene. 2024 – actualidad (graduación prevista: dic. 2027) |
-| **Centro Colombo Americano** · Bogotá | Programa de inglés completo |
+| **Pontificia Universidad Javeriana** · Bogotá | B.S. in Systems Engineering · Jan 2024 – present (expected graduation: Dec 2027) |
+| **Centro Colombo Americano** · Bogotá | Complete English program |
 
-## Experiencia
+## Experience
 
-**Monitor · Redes y Comunicaciones** — Pontificia Universidad Javeriana · *jul. 2025 – actualidad*
-- Explico los fundamentos de redes y el funcionamiento de los protocolos.
-- Acompaño laboratorios de configuración, enrutamiento, conmutación y diagnóstico de fallas.
-- Oriento a los estudiantes en la interpretación de capturas de paquetes y problemas de conectividad.
+**Teaching Assistant · Networks and Communications** — Pontificia Universidad Javeriana · *Jul 2025 – present*
+- Explain networking fundamentals and how communication protocols work.
+- Support lab sessions on configuration, routing, switching, and troubleshooting.
+- Guide students in reading packet captures and diagnosing connectivity issues.
 
-`Wireshark` `TCP/IP` `IPv4/IPv6` `VLANs` `Ethernet` `Enrutamiento y conmutación`
+`Wireshark` `TCP/IP` `IPv4/IPv6` `VLANs` `Ethernet` `Routing & Switching`
 
-## Proyectos destacados
+## Featured projects
 
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| 🥇 [**TerraGalega**](https://github.com/Terra-Galega/TerraGalega) | Pedidos, reservas y domicilios para un restaurante de comida española, con asistente conversacional basado en Gemini. **Primer lugar**, competencia de proyectos de Desarrollo Web. | Angular · Tailwind · Spring Boot · Gemini API |
-| 🥇 [**ParkMe**](https://github.com/ICM2610G1/ParkMe) | App para encontrar, reservar y calificar parqueaderos, con chat y notificaciones. **Primer lugar**, Engineering ProjectFest. | Kotlin · Jetpack Compose · Flutter · Firebase |
-| [**Syntara**](https://github.com/calderonDavid/Syntara-Frontend) | Plataforma de compras asistida por IA para comparar precios, promociones y descuentos ([base de datos](https://github.com/calderonDavid/Base-de-Datos-MongoDB-Syntara)). | Angular · Node.js · MongoDB · OpenAI API |
-| [**Semáforos distribuidos**](https://github.com/calderonDavid/Proyecto-Intro-Sistemas-DIstribuidos) | Control de tráfico en tres nodos con sensores, analítica, réplica de base de datos y mensajes cifrados. | Java · ZeroMQ · MongoDB |
-| [**Reservas de un parque**](https://github.com/calderonDavid/Sistemas-Operativos-2530/tree/proyecto-reservas-parque) | Cliente/servidor con pipes FIFO e hilos POSIX para gestionar el aforo de un parque. | C · pthreads · Linux |
-| [**Taller 3 · Computación Móvil**](https://github.com/calderonDavid/Taller-3-Computacion-Movil) | Ubicación en tiempo real y notificaciones entre usuarios con Google Maps y Firebase. | Kotlin · Compose · Firebase |
-| [**GrowGuard**](https://github.com/calderonDavid/growguard) | Monitor de humedad del suelo y riego con una ESP32 conectada por puerto serial. | Java · ESP32 |
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| 🥇 [**TerraGalega**](https://github.com/Terra-Galega/TerraGalega) | Orders, reservations, and delivery for a Spanish restaurant, with a Gemini-powered conversational assistant. **First place**, Web Development course project competition. | Angular · Tailwind · Spring Boot · Gemini API |
+| 🥇 [**ParkMe**](https://github.com/ICM2610G1/ParkMe) | App to find, book, and rate parking lots, with chat and notifications. **First place**, Engineering ProjectFest. | Kotlin · Jetpack Compose · Flutter · Firebase |
+| [**Syntara**](https://github.com/calderonDavid/Syntara-Frontend) | AI-assisted shopping platform to compare prices, promotions, and discounts ([database](https://github.com/calderonDavid/Base-de-Datos-MongoDB-Syntara)). | Angular · Node.js · MongoDB · OpenAI API |
+| [**Distributed traffic lights**](https://github.com/calderonDavid/Proyecto-Intro-Sistemas-DIstribuidos) | Three-node traffic control system with sensors, analytics, database replication, and encrypted messaging. | Java · ZeroMQ · MongoDB |
+| [**Park reservation system**](https://github.com/calderonDavid/Sistemas-Operativos-2530/tree/proyecto-reservas-parque) | Client/server system using FIFO pipes and POSIX threads to manage a park's capacity. | C · pthreads · Linux |
+| [**Mobile Computing · Lab 3**](https://github.com/calderonDavid/Taller-3-Computacion-Movil) | Real-time location sharing and user-to-user notifications with Google Maps and Firebase. | Kotlin · Compose · Firebase |
+| [**GrowGuard**](https://github.com/calderonDavid/growguard) | Soil moisture and irrigation monitor using an ESP32 connected over serial. | Java · ESP32 |
 
 <details>
-<summary><b>Más trabajos académicos</b></summary>
+<summary><b>More academic work</b></summary>
 
-| Repositorio | Contenido |
-|-------------|-----------|
-| [Estructura-de-Datos](https://github.com/calderonDavid/Estructura-de-Datos) | Genomas en FASTA, compresión de Huffman y grafos en C++. |
-| [Sistemas-Operativos-2530](https://github.com/calderonDavid/Sistemas-Operativos-2530) | Procesos, hilos, sincronización, OpenMP y evaluación de rendimiento en C. |
-| [Desarrollo-Web](https://github.com/calderonDavid/Desarrollo-Web) · [Taller-RXJS](https://github.com/calderonDavid/Taller-RXJS) | HTML, CSS, JavaScript, Angular y RxJS. |
+| Repository | Content |
+|------------|---------|
+| [Estructura-de-Datos](https://github.com/calderonDavid/Estructura-de-Datos) | FASTA genome processing, Huffman compression, and graphs in C++. |
+| [Sistemas-Operativos-2530](https://github.com/calderonDavid/Sistemas-Operativos-2530) | Processes, threads, synchronization, OpenMP, and performance evaluation in C. |
+| [Desarrollo-Web](https://github.com/calderonDavid/Desarrollo-Web) · [Taller-RXJS](https://github.com/calderonDavid/Taller-RXJS) | HTML, CSS, JavaScript, Angular, and RxJS. |
 
 </details>
 
-## Reconocimientos
+## Awards
 
-- 🥇 **ParkMe** — Primer lugar, Engineering ProjectFest, Pontificia Universidad Javeriana.
-- 🥇 **TerraGalega** — Primer lugar, competencia de proyectos del curso de Desarrollo Web.
-- 🥈 **Crypto Ticker** — Segundo lugar, Engineering ExpoProyectos, Pontificia Universidad Javeriana.
+- 🥇 **ParkMe** — First place, Engineering ProjectFest, Pontificia Universidad Javeriana.
+- 🥇 **TerraGalega** — First place, Web Development course project competition.
+- 🥈 **Crypto Ticker** — Second place, Engineering ExpoProyectos, Pontificia Universidad Javeriana.
 
-## Tecnologías
+## Tech stack
 
-**Lenguajes**
+**Languages**
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
@@ -77,7 +77,7 @@ Estudiante de sexto semestre de Ingeniería de Sistemas con experiencia práctic
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 
-**Frameworks y desarrollo**
+**Frameworks & development**
 <p>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
@@ -89,7 +89,7 @@ Estudiante de sexto semestre de Ingeniería de Sistemas con experiencia práctic
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
 
-**Datos, nube e IA**
+**Data, cloud & AI**
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
@@ -100,7 +100,7 @@ Estudiante de sexto semestre de Ingeniería de Sistemas con experiencia práctic
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
 </p>
 
-**Herramientas, redes y sistemas**
+**Tools, networking & systems**
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
